@@ -1,0 +1,777 @@
+@charset "UTF-8";
+
+/* リセット */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+/* html基本設定 */
+html {
+  box-sizing: border-box;
+}
+
+/* body 基本設定 */
+body {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  min-height: 100vh;
+  position: relative;
+}
+main {
+  padding-bottom: 160px;
+}
+
+.en {
+  font-family: "Ultra", serif;
+  /* font-weight: 400; */
+  font-style: normal;
+}
+
+/* media */
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+  object-fit: cover;
+  height: auto;
+}
+
+/* links */
+a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+/* lists */
+ul,
+ol {
+  list-style: none;
+}
+
+/* hamburger */
+.hamburger {
+  display: none;
+}
+
+/* wrapper */
+.wrapper {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-inline: 3%;
+}
+
+.wrapper-2 {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* sec-title */
+.sec-title {
+  font-size: 40px;
+  margin-bottom: 100px;
+  display: inline-block;
+  border-bottom: 1px solid;
+}
+
+.sec-title-2 {
+  font-size: 24px;
+  margin-bottom: 50px;
+  display: inline-block;
+  border-bottom: 1px solid;
+}
+
+/* header */
+.hero {
+  background-image: url(../img/1-main-visual.jpg);
+  width: 100%;
+  height: calc(100vh - 60px);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* hero　ページ専用 */
+.hero {
+  height: 100vh;
+}
+
+.hero h1 {
+  font-size: 50px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+}
+
+/* h1 全体のデフォルトスタイル */
+h1 {
+  font-size: 50px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+nav {
+  background-color: #333;
+  padding-inline: 3%;
+}
+
+nav ul {
+  display: flex;
+  justify-content: end;
+  height: 60px;
+  color: aliceblue;
+  align-items: center;
+  gap: 30px;
+}
+
+nav ul li {
+  line-height: 1;
+  position: relative;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+nav ul li:hover {
+  opacity: 0.3;
+}
+
+/* about us */
+.about {
+  height: 75vh;
+  background-image: url(../img/2-about-us.jpg);
+  background-size: cover;
+  background-position: center;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.about-content p {
+  text-align: left;
+  margin-bottom: 5px;
+  line-height: 2;
+}
+
+/* menu */
+.menu {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: space-between;
+}
+
+.menu-item a img {
+  transition: opacity 0.3s ease;
+}
+
+.menu-item a img:hover {
+  opacity: 0.3;
+}
+
+.menu-item img {
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* news */
+.news {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.news-lists {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.news-lists dt {
+  width: 50%;
+  text-align: left;
+  border-bottom: 1px solid;
+  padding: 20px 0;
+}
+
+.news-lists dt:first-of-type {
+  border-top: 1px solid;
+}
+
+.news-lists span {
+  margin-left: 20px;
+  border: 1px solid;
+  padding: 3px;
+}
+
+.news-lists dd {
+  width: 50%;
+  text-align: left;
+  border-bottom: 1px solid;
+  padding: 20px;
+}
+
+.news-lists dd:first-of-type {
+  border-top: 1px solid;
+}
+
+/* buttonのtransition */
+.btn {
+  margin-top: 60px;
+  text-align: center;
+  padding-inline: 4%;
+  display: inline-block;
+  padding: 15px 50px;
+  border: 1px solid;
+}
+
+.btn:hover {
+  opacity: 0.3;
+}
+
+/* location */
+.location {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.location iframe {
+  width: 100%;
+  height: 400px;
+}
+
+/* footer */
+footer {
+  margin-top: 120px;
+  background-color: #333;
+  /* height: 55px; */
+  color: aliceblue;
+  padding-block: 50px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}
+
+footer .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer ul {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+footer ul li {
+  line-height: 1;
+}
+
+footer ul li:hover {
+  color: darkgoldenrod;
+}
+
+/************* menu-detail ***************/
+.hero-small {
+  height: 300px;
+  position: relative;
+}
+
+/* 共通 */
+.fixed-bg {
+  height: 300px;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  position: relative;
+}
+
+.hero-title {
+  padding-inline: 5%;
+  width: 100%;
+  color: aliceblue;
+  font-weight: bolder;
+  font-size: 45px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+/* udon-img */
+.udon-img {
+  background-image: url(../img/menu-detail-top.jpg);
+}
+
+/* how-to-order */
+.how-to-order {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.sec-title-2 {
+  display: block;
+  margin: 0 auto 40px;
+  border-bottom: 0.5px solid;
+  padding-bottom: 5px;
+}
+
+.order-box {
+  width: 80%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+  border: 0.5px solid;
+  text-align: left;
+  line-height: 1.8;
+}
+
+.order-flow-en {
+  margin-bottom: 30px;
+}
+
+.order-box ol {
+  list-style: decimal;
+  margin-left: 20px;
+}
+
+/* udon-list */
+.udon-list {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.circle-item img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+}
+
+.grid-udon-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* options */
+.options {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.option-box {
+  border: 0.5px solid;
+  width: 80%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+  /* text-align: left; */
+  line-height: 1.8;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col {
+  text-align: left;
+  width: 50%;
+}
+
+.col ul {
+  list-style: circle;
+  padding-left: 20px;
+}
+
+/* onigiri-list */
+
+/* soup */
+.note {
+  margin: 20px 0;
+  text-align: right;
+  font-size: 13px;
+}
+
+/* onigiri-img */
+.onigiri-img {
+  background-image: url(../img/menu-rice-ball.jpg);
+  margin-top: 80px;
+}
+
+/* onigiri-list */
+.onigiri-list {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.grid-onigiri-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* soupdrinks-img */
+.soupdrinks-img {
+  background-image: url(../img/menu-drink.jpg);
+}
+
+/* soup-drinks-list */
+.soup-drinks-list {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.grid-soupdrinks-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* to TOP */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 30px;
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 25px solid pink;
+  cursor: pointer;
+  z-index: 99;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.back-to-top:hover {
+  opacity: 1;
+}
+
+.back-to-top.hide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/*********** NEWS *************/
+.news-top-img {
+  background-image: url(../img/news_img.jpg);
+  background-position: center;
+}
+
+/*********** NEWS detail ******************/
+.news-detail .article img,
+.news-detail .article time {
+  display: block;
+}
+
+.news-detail {
+  margin-top: 80px;
+}
+
+.date {
+  margin-bottom: 40px;
+}
+
+.article {
+  text-align: center;
+}
+
+.article img {
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+}
+
+.article .text {
+  padding: 0 3%;
+  margin: 0 auto;
+  text-align: left;
+  margin-top: 40px;
+}
+
+.news-detail .text {
+  text-align: left;
+  margin-bottom: 20px;
+  line-height: 2;
+}
+
+.news-detail .text p:nth-child(3),
+.news-detail .text p:nth-child(6) {
+  margin-bottom: 25px;
+}
+
+/********** contact ********************/
+.contact-top-img {
+  background-image: url(../img/1-main-visual.jpg);
+  background-size: cover;
+}
+.wpcf7-spinner {
+  display: none;
+}
+.wpcf7 form.sent .wpcf7-response-output {
+    border-color: #46b450;
+    position: absolute;
+    bottom: 106px;
+    z-index: 2;
+    right: 0;
+    left: 0;
+}
+
+.contactform {
+  margin-top: 80px;
+  padding-inline: 4%;
+}
+
+.contactform {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.contactform dt {
+  width: 15%;
+  font-size: 14px;
+}
+
+.contactform dd {
+  width: 85%;
+  margin-bottom: 10px;
+}
+
+.contactform dd input,
+.contactform dd textarea {
+  width: 100%;
+  border: 1px solid #c8c8c8;
+  padding: 10px;
+}
+
+.contactform dd textarea {
+  height: 10rem;
+}
+
+.contact-wrapper .submit-btn {
+  text-align: center;
+}
+
+.contact-wrapper .submit-btn input {
+  width: 200px;
+  padding: 15px 30px;
+  border: 1px solid #c8c8c8;
+}
+
+/********* responsive *********/
+@media (max-width: 767px) {
+  .wrapper {
+    width: 95%;
+    padding-inline: 4%;
+  }
+
+  .hero-small {
+    height: 200px;
+    background-position: center;
+  }
+
+  .hero-small h1 {
+    font-size: 40px;
+  }
+
+  .hero {
+    background-image: url(../img/1_main-visual_mobile.jpg);
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .sec-title {
+    font-size: 24px;
+  }
+
+  .about-content p {
+    font-size: 12px;
+  }
+
+  .menu-items {
+    flex-direction: column;
+  }
+
+  .sec-title {
+    margin-bottom: 50px;
+  }
+
+  .menu-item {
+    margin-bottom: 40px;
+  }
+
+  .news-lists dd:first-of-type {
+    border-top: none;
+  }
+
+  .news-lists {
+    flex-direction: column;
+    font-size: 12px;
+  }
+
+  .news-lists dt {
+    width: 100%;
+    border-bottom: none;
+  }
+
+  .news-lists dd {
+    padding-left: 0;
+    width: 100%;
+  }
+
+  footer .wrapper {
+    flex-direction: column-reverse;
+    gap: 15px;
+  }
+
+  footer ul {
+    font-size: 14px;
+    gap: 24px;
+  }
+
+  footer small {
+    font-size: 8px;
+  }
+
+  .circle-item img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .circle-item p {
+    font-size: 14px;
+  }
+
+  .article img {
+    width: 300px;
+    height: 200px;
+  }
+
+  /* hamburger menu */
+  .hamburger {
+    width: 50px;
+    height: 18px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2000;
+    cursor: pointer;
+    display: block;
+  }
+
+  /* ハンバーガーメニューの線の設定 */
+  .hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: grey;
+    border-radius: 3px;
+    transition: all 0.5s ease;
+    position: absolute;
+  }
+
+  .hamburger span:nth-child(1) {
+    top: 0px;
+  }
+
+  .hamburger span:nth-child(2) {
+    top: 50%;
+  }
+
+  .hamburger span:nth-child(3) {
+    top: 100%;
+  }
+
+  .open .hamburger span {
+    background-color: white;
+  }
+
+  .open .hamburger span:nth-child(1) {
+    transform: rotate(-45deg);
+    top: 50%;
+  }
+
+  .open .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .open .hamburger span:nth-child(3) {
+    transform: rotate(45deg);
+    top: 50%;
+  }
+
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 60%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding-top: 100px;
+    transition: right 0.4s ease;
+    z-index: 1500;
+    display: block;
+  }
+
+  nav ul {
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    height: auto;
+  }
+
+  nav li {
+    margin-bottom: 30px;
+  }
+
+  nav a {
+    color: #fff;
+    font-size: 18px;
+  }
+
+  .open nav {
+    right: 0;
+  }
+
+  /* contact */
+  .contactform dt,
+  .contactform dd {
+    width: 100%;
+  }
+
+  .sec-title-2 {
+    font-size: 16px;
+  }
+
+  /* menu-detail */
+  .option-box {
+    padding: 30px 5px;
+  }
+
+  .col {
+    font-size: 10px;
+  }
+
+  .order-box {
+    font-size: 14px;
+  }
+}
